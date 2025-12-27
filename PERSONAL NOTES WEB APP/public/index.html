@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Notes App</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="bg-blob blob-yellow"></div>
+  <div class="bg-blob blob-blue"></div>
+
+  <div class="app">
+
+    <div class="header">
+      <h1>📝 Notes</h1>
+      <button id="themeToggle">🌙</button>
+    </div>
+
+    <textarea id="noteInput" placeholder="Write something meaningful..."></textarea>
+
+    <div class="note-options">
+      <span>Color</span>
+      <div class="colors">
+        <button data-color="yellow"></button>
+        <button data-color="blue"></button>
+        <button data-color="green"></button>
+        <button data-color="pink"></button>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button id="addBtn">Add Note</button>
+      <input id="search" placeholder="Search notes..." />
+    </div>
+
+    <div id="notes"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
